@@ -55,7 +55,7 @@ For developers and researchers wanting to benchmark this architecture, here is t
 *(Note: The cofactor is strictly even, mathematically guaranteeing the existence of the rational 2-torsion kernel).*
 
 #### The "Genetic Link" and Isogeny Constants
-While empirical hardware benchmarks currently model the 479-bit curve, a remarkable algebraic property emerged during the parameter search: **BLS12-539+ is genetically linked to BLS12-479+**. 
+Beyond the empirical benchmarks above, the parameter search revealed a remarkable algebraic property: **BLS12-539+ is genetically linked to BLS12-479+**. 
 
 For both curves, the optimal base equation resolves to $E: y^2 = x^3 + 1$. Because the equation $x^3 + 1 = 0$ yields a trivial integer root ($x_0 = -1$), evaluating Vélu's formulas produces the exact same universally small 2-isogeny constants for both the 479-bit and 539-bit fields.
 
